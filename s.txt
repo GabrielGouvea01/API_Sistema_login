@@ -1,0 +1,11 @@
+def iniciar_node():
+    # Caminho da pasta onde está o seu arquivo server.js do Node
+    # O Python vai entrar na pasta certa antes de rodar o comando
+    pasta_node = r"\Documentos Gabriel Escola\Projeto-Senai\App-Back-Front"
+    
+    try:
+        # Roda o "node server.js" dentro da pasta correta em segundo plano
+        subprocess.Popen("node server.js", shell=True, cwd=pasta_node)
+        print("🚀 Servidor Node.js iniciado com sucesso em segundo plano!")
+    except Exception as e:
+        print(f"❌ Erro ao tentar iniciar o Node.js: {e}")

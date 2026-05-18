@@ -1,0 +1,41 @@
+body{
+    background: url("https://images7.alphacoders.com/133/thumb-1920-1330312.png")center/cover;
+    height: 100vh;
+    margin: 0;
+    align-items: center;
+    justify-content: center;
+    display: flex;
+}
+
+form{
+    background: rgba(92, 34, 24, 0.612);
+    padding: 40px;
+    width: 200px;
+    border-radius: 10px;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+h1{
+    font-family: 'Courier New', Courier, monospace;
+    color: black;
+    font-size: large;
+    font-weight: bold;
+}
+
+input, button{
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    margin-top: 10px;
+    border-radius: 5px;
+    padding: 10px;
+    width: 100%;
+    font-weight: bold;
+    color:black;
+}
+
+button{
+    width: 112%;
+}
